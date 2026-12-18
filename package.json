@@ -1,0 +1,8 @@
+{
+ "name":"gatemate-can-t2-walk",
+ "private":true,
+ "type":"module",
+ "scripts":{"bundle":"node bundle.cjs","test":"node validate.mjs && node test.mjs full && node check-tour.mjs"},
+ "dependencies":{"three":"0.180.0"},
+ "devDependencies":{"esbuild":"0.28.2","playwright":"1.66.0"}
+}

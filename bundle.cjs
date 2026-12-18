@@ -1,0 +1,8 @@
+const fs=require('node:fs'),cp=require('node:child_process'),path=require('node:path'),z=require('node:zlib')
+process.chdir(__dirname)
+const pathToBuild=fs.existsSync('node_modules/.bin/esbuild')?'node_modules/.bin/esbuild':path.join('../node_modules/.pnpm',fs.readdirSync('../node_modules/.pnpm').find(k=>k.startsWith('esbuild@')),'node_modules/esbuild/bin/esbuild')
+const js=cp.execFileSync(pathToBuild,['viewer.js','--bundle','--minify','--target=es2022','--legal-comments=inline'],{maxBuffer:5e6,encoding:'utf8'})
+if(!fs.existsSync('assets/buffer.gz')||fs.statSync('assets/buffer.gz').mtimeMs<fs.statSync('assets/T2-interior.glb').mtimeMs)fs.writeFileSync('assets/buffer.gz',z.gzipSync(fs.readFileSync('assets/T2-interior.glb'),{level:6}))
+const html=fs.readFileSync('shell.html','utf8').replace('__MODEL__',fs.readFileSync('assets/buffer.gz').toString('base64')).replace('__SCRIPT__',()=>js.replaceAll('</script','<\\/script'))
+fs.writeFileSync('GateMate-T2-Walk.html',html)
+fs.copyFileSync(path.resolve(path.dirname(require.resolve('three')),'../LICENSE'),'THREE-LICENSE.txt')
