@@ -1,0 +1,4383 @@
+{
+ "version": "can-t2-study-1",
+ "surveyed": false,
+ "units": "illustrative",
+ "floorHeight": 10,
+ "axes": "east,south; Three.js=[x,10*(floor-1),y]",
+ "nodes": {
+  "D41": {
+   "id": "D41",
+   "floor": 3,
+   "x": -224,
+   "y": 152,
+   "label": "41 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D42": {
+   "id": "D42",
+   "floor": 3,
+   "x": -153,
+   "y": 152,
+   "label": "42 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D43": {
+   "id": "D43",
+   "floor": 3,
+   "x": -118,
+   "y": 152,
+   "label": "43 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 2
+  },
+  "D44": {
+   "id": "D44",
+   "floor": 3,
+   "x": -49,
+   "y": 152,
+   "label": "44 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D45": {
+   "id": "D45",
+   "floor": 3,
+   "x": -14,
+   "y": 152,
+   "label": "45 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D46": {
+   "id": "D46",
+   "floor": 3,
+   "x": 58,
+   "y": 152,
+   "label": "46 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D47": {
+   "id": "D47",
+   "floor": 3,
+   "x": 93,
+   "y": 152,
+   "label": "47 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "D48": {
+   "id": "D48",
+   "floor": 3,
+   "x": 198,
+   "y": 152,
+   "label": "48 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "CI-C": {
+   "id": "CI-C",
+   "floor": 3,
+   "x": -197,
+   "y": 115,
+   "label": "C 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleC": {
+   "id": "aisleC",
+   "floor": 3,
+   "x": -197,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-D": {
+   "id": "CI-D",
+   "floor": 3,
+   "x": -162,
+   "y": 115,
+   "label": "D 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 2
+  },
+  "aisleD": {
+   "id": "aisleD",
+   "floor": 3,
+   "x": -162,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-E": {
+   "id": "CI-E",
+   "floor": 3,
+   "x": -127,
+   "y": 115,
+   "label": "E 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleE": {
+   "id": "aisleE",
+   "floor": 3,
+   "x": -127,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-F": {
+   "id": "CI-F",
+   "floor": 3,
+   "x": -92,
+   "y": 115,
+   "label": "F 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleF": {
+   "id": "aisleF",
+   "floor": 3,
+   "x": -92,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-G": {
+   "id": "CI-G",
+   "floor": 3,
+   "x": -57,
+   "y": 115,
+   "label": "G 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 2
+  },
+  "aisleG": {
+   "id": "aisleG",
+   "floor": 3,
+   "x": -57,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-H": {
+   "id": "CI-H",
+   "floor": 3,
+   "x": -22,
+   "y": 115,
+   "label": "H 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleH": {
+   "id": "aisleH",
+   "floor": 3,
+   "x": -22,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-J": {
+   "id": "CI-J",
+   "floor": 3,
+   "x": 13,
+   "y": 115,
+   "label": "J 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleJ": {
+   "id": "aisleJ",
+   "floor": 3,
+   "x": 13,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-K": {
+   "id": "CI-K",
+   "floor": 3,
+   "x": 22,
+   "y": 115,
+   "label": "K 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleK": {
+   "id": "aisleK",
+   "floor": 3,
+   "x": 22,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-L": {
+   "id": "CI-L",
+   "floor": 3,
+   "x": 57,
+   "y": 115,
+   "label": "L 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleL": {
+   "id": "aisleL",
+   "floor": 3,
+   "x": 57,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-M": {
+   "id": "CI-M",
+   "floor": 3,
+   "x": 92,
+   "y": 115,
+   "label": "M 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleM": {
+   "id": "aisleM",
+   "floor": 3,
+   "x": 92,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-N": {
+   "id": "CI-N",
+   "floor": 3,
+   "x": 127,
+   "y": 115,
+   "label": "N 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 2
+  },
+  "aisleN": {
+   "id": "aisleN",
+   "floor": 3,
+   "x": 127,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-P": {
+   "id": "CI-P",
+   "floor": 3,
+   "x": 162,
+   "y": 115,
+   "label": "P 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleP": {
+   "id": "aisleP",
+   "floor": 3,
+   "x": 162,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "CI-Q": {
+   "id": "CI-Q",
+   "floor": 3,
+   "x": 197,
+   "y": 115,
+   "label": "Q 值机岛",
+   "kind": "counter",
+   "zone": "public",
+   "priority": 1
+  },
+  "aisleQ": {
+   "id": "aisleQ",
+   "floor": 3,
+   "x": 197,
+   "y": 32,
+   "label": "",
+   "kind": "turn",
+   "zone": "public",
+   "priority": 0
+  },
+  "LiftFood3": {
+   "id": "LiftFood3",
+   "floor": 3,
+   "x": 0,
+   "y": 5,
+   "label": "餐饮层电梯",
+   "kind": "lift",
+   "zone": "public",
+   "priority": 2
+  },
+  "SEC-D": {
+   "id": "SEC-D",
+   "floor": 3,
+   "x": -111,
+   "y": -44,
+   "label": "国内安检",
+   "kind": "security",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "SEC-I": {
+   "id": "SEC-I",
+   "floor": 3,
+   "x": 139,
+   "y": -44,
+   "label": "国际联检",
+   "kind": "security",
+   "zone": "international",
+   "priority": 3
+  },
+  "LiftD3": {
+   "id": "LiftD3",
+   "floor": 3,
+   "x": -270,
+   "y": -102,
+   "label": "国内候机换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "LiftI3": {
+   "id": "LiftI3",
+   "floor": 3,
+   "x": 267,
+   "y": -102,
+   "label": "北指廊换层",
+   "kind": "lift",
+   "zone": "international",
+   "priority": 3
+  },
+  "AE5": {
+   "id": "AE5",
+   "floor": 3,
+   "x": 300,
+   "y": 159,
+   "label": "东五指廊",
+   "kind": "pier",
+   "zone": "international",
+   "priority": 3
+  },
+  "AE4": {
+   "id": "AE4",
+   "floor": 3,
+   "x": 300,
+   "y": 505,
+   "label": "东四指廊",
+   "kind": "pier",
+   "zone": "international",
+   "priority": 3
+  },
+  "A145": {
+   "id": "A145",
+   "floor": 3,
+   "x": 391,
+   "y": 180,
+   "label": "A145",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A146": {
+   "id": "A146",
+   "floor": 3,
+   "x": 449,
+   "y": 180,
+   "label": "A146",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A147": {
+   "id": "A147",
+   "floor": 3,
+   "x": 503,
+   "y": 180,
+   "label": "A147",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A148": {
+   "id": "A148",
+   "floor": 3,
+   "x": 526,
+   "y": 159,
+   "label": "A148",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A149": {
+   "id": "A149",
+   "floor": 3,
+   "x": 503,
+   "y": 138,
+   "label": "A149",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A150": {
+   "id": "A150",
+   "floor": 3,
+   "x": 449,
+   "y": 138,
+   "label": "A150",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A151": {
+   "id": "A151",
+   "floor": 3,
+   "x": 391,
+   "y": 138,
+   "label": "A151",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A135": {
+   "id": "A135",
+   "floor": 3,
+   "x": 384,
+   "y": 526,
+   "label": "A135",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A136": {
+   "id": "A136",
+   "floor": 3,
+   "x": 426,
+   "y": 526,
+   "label": "A136",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A137": {
+   "id": "A137",
+   "floor": 3,
+   "x": 466,
+   "y": 526,
+   "label": "A137",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A138": {
+   "id": "A138",
+   "floor": 3,
+   "x": 503,
+   "y": 526,
+   "label": "A138",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A139": {
+   "id": "A139",
+   "floor": 3,
+   "x": 526,
+   "y": 512,
+   "label": "A139",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A140": {
+   "id": "A140",
+   "floor": 3,
+   "x": 526,
+   "y": 498,
+   "label": "A140",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A141": {
+   "id": "A141",
+   "floor": 3,
+   "x": 503,
+   "y": 484,
+   "label": "A141",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A142": {
+   "id": "A142",
+   "floor": 3,
+   "x": 452,
+   "y": 484,
+   "label": "A142",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A143": {
+   "id": "A143",
+   "floor": 3,
+   "x": 389,
+   "y": 484,
+   "label": "A143",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A152": {
+   "id": "A152",
+   "floor": 3,
+   "x": 309,
+   "y": 18,
+   "label": "A152",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A153": {
+   "id": "A153",
+   "floor": 3,
+   "x": 309,
+   "y": -17,
+   "label": "A153",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "A154": {
+   "id": "A154",
+   "floor": 3,
+   "x": 309,
+   "y": -56,
+   "label": "A154",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 1
+  },
+  "BE6": {
+   "id": "BE6",
+   "floor": 3,
+   "x": 397,
+   "y": -303,
+   "label": "东六指廊",
+   "kind": "pier",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "B156": {
+   "id": "B156",
+   "floor": 3,
+   "x": 422,
+   "y": -282,
+   "label": "B156",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B157": {
+   "id": "B157",
+   "floor": 3,
+   "x": 467,
+   "y": -282,
+   "label": "B157",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B158": {
+   "id": "B158",
+   "floor": 3,
+   "x": 524,
+   "y": -290,
+   "label": "B158",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B159": {
+   "id": "B159",
+   "floor": 3,
+   "x": 524,
+   "y": -302,
+   "label": "B159",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B160": {
+   "id": "B160",
+   "floor": 3,
+   "x": 524,
+   "y": -315,
+   "label": "B160",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B161": {
+   "id": "B161",
+   "floor": 3,
+   "x": 511,
+   "y": -323,
+   "label": "B161",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B162": {
+   "id": "B162",
+   "floor": 3,
+   "x": 489,
+   "y": -325,
+   "label": "B162",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B163": {
+   "id": "B163",
+   "floor": 3,
+   "x": 467,
+   "y": -325,
+   "label": "B163",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B164": {
+   "id": "B164",
+   "floor": 3,
+   "x": 429,
+   "y": -325,
+   "label": "B164",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B165": {
+   "id": "B165",
+   "floor": 3,
+   "x": 400,
+   "y": -325,
+   "label": "B165",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B166": {
+   "id": "B166",
+   "floor": 3,
+   "x": 380,
+   "y": -314,
+   "label": "B166",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "LiftE3": {
+   "id": "LiftE3",
+   "floor": 3,
+   "x": 328,
+   "y": -185,
+   "label": "东六换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "LiftD2": {
+   "id": "LiftD2",
+   "floor": 2,
+   "x": -270,
+   "y": -102,
+   "label": "国内候机换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "NW": {
+   "id": "NW",
+   "floor": 2,
+   "x": -270,
+   "y": -140,
+   "label": "北指廊",
+   "kind": "pier",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "BW5": {
+   "id": "BW5",
+   "floor": 2,
+   "x": -300,
+   "y": 159,
+   "label": "西五指廊",
+   "kind": "pier",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "BW4": {
+   "id": "BW4",
+   "floor": 2,
+   "x": -300,
+   "y": 505,
+   "label": "西四指廊",
+   "kind": "pier",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "B251": {
+   "id": "B251",
+   "floor": 2,
+   "x": -414,
+   "y": 180,
+   "label": "B251",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B252": {
+   "id": "B252",
+   "floor": 2,
+   "x": -461,
+   "y": 180,
+   "label": "B252",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B253": {
+   "id": "B253",
+   "floor": 2,
+   "x": -511,
+   "y": 180,
+   "label": "B253",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "B254": {
+   "id": "B254",
+   "floor": 2,
+   "x": -528,
+   "y": 168,
+   "label": "B254",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B255": {
+   "id": "B255",
+   "floor": 2,
+   "x": -528,
+   "y": 152,
+   "label": "B255",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B256": {
+   "id": "B256",
+   "floor": 2,
+   "x": -528,
+   "y": 142,
+   "label": "B256",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B257": {
+   "id": "B257",
+   "floor": 2,
+   "x": -509,
+   "y": 138,
+   "label": "B257",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B258": {
+   "id": "B258",
+   "floor": 2,
+   "x": -459,
+   "y": 138,
+   "label": "B258",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B259": {
+   "id": "B259",
+   "floor": 2,
+   "x": -412,
+   "y": 138,
+   "label": "B259",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B260": {
+   "id": "B260",
+   "floor": 2,
+   "x": -373,
+   "y": 138,
+   "label": "B260",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B238": {
+   "id": "B238",
+   "floor": 2,
+   "x": -421,
+   "y": 526,
+   "label": "B238",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B239": {
+   "id": "B239",
+   "floor": 2,
+   "x": -457,
+   "y": 526,
+   "label": "B239",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B240": {
+   "id": "B240",
+   "floor": 2,
+   "x": -507,
+   "y": 526,
+   "label": "B240",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B241": {
+   "id": "B241",
+   "floor": 2,
+   "x": -526,
+   "y": 511,
+   "label": "B241",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B242": {
+   "id": "B242",
+   "floor": 2,
+   "x": -526,
+   "y": 497,
+   "label": "B242",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B243": {
+   "id": "B243",
+   "floor": 2,
+   "x": -509,
+   "y": 484,
+   "label": "B243",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "B244": {
+   "id": "B244",
+   "floor": 2,
+   "x": -464,
+   "y": 484,
+   "label": "B244",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B245": {
+   "id": "B245",
+   "floor": 2,
+   "x": -425,
+   "y": 484,
+   "label": "B245",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B246": {
+   "id": "B246",
+   "floor": 2,
+   "x": -370,
+   "y": 484,
+   "label": "B246",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B173": {
+   "id": "B173",
+   "floor": 2,
+   "x": -202,
+   "y": -151,
+   "label": "B173",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B172": {
+   "id": "B172",
+   "floor": 2,
+   "x": -124,
+   "y": -151,
+   "label": "B172",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B171": {
+   "id": "B171",
+   "floor": 2,
+   "x": -61,
+   "y": -151,
+   "label": "B171",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B170": {
+   "id": "B170",
+   "floor": 2,
+   "x": 61,
+   "y": -151,
+   "label": "B170",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B169": {
+   "id": "B169",
+   "floor": 2,
+   "x": 124,
+   "y": -151,
+   "label": "B169",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B168": {
+   "id": "B168",
+   "floor": 2,
+   "x": 202,
+   "y": -151,
+   "label": "B168",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B261": {
+   "id": "B261",
+   "floor": 2,
+   "x": -309,
+   "y": 48,
+   "label": "B261",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B262": {
+   "id": "B262",
+   "floor": 2,
+   "x": -309,
+   "y": 9,
+   "label": "B262",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B263": {
+   "id": "B263",
+   "floor": 2,
+   "x": -309,
+   "y": -31,
+   "label": "B263",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B264": {
+   "id": "B264",
+   "floor": 2,
+   "x": -309,
+   "y": -73,
+   "label": "B264",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "BW6": {
+   "id": "BW6",
+   "floor": 2,
+   "x": -397,
+   "y": -303,
+   "label": "西六指廊",
+   "kind": "pier",
+   "zone": "domestic",
+   "priority": 3
+  },
+  "B267": {
+   "id": "B267",
+   "floor": 2,
+   "x": -448,
+   "y": -282,
+   "label": "B267",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B268": {
+   "id": "B268",
+   "floor": 2,
+   "x": -501,
+   "y": -282,
+   "label": "B268",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B269": {
+   "id": "B269",
+   "floor": 2,
+   "x": -524,
+   "y": -288,
+   "label": "B269",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B270": {
+   "id": "B270",
+   "floor": 2,
+   "x": -524,
+   "y": -298,
+   "label": "B270",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B271": {
+   "id": "B271",
+   "floor": 2,
+   "x": -524,
+   "y": -309,
+   "label": "B271",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B272": {
+   "id": "B272",
+   "floor": 2,
+   "x": -524,
+   "y": -320,
+   "label": "B272",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B273": {
+   "id": "B273",
+   "floor": 2,
+   "x": -509,
+   "y": -325,
+   "label": "B273",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B274": {
+   "id": "B274",
+   "floor": 2,
+   "x": -464,
+   "y": -325,
+   "label": "B274",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B275": {
+   "id": "B275",
+   "floor": 2,
+   "x": -420,
+   "y": -325,
+   "label": "B275",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B276": {
+   "id": "B276",
+   "floor": 2,
+   "x": -398,
+   "y": -325,
+   "label": "B276",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B250": {
+   "id": "B250",
+   "floor": 2,
+   "x": -311,
+   "y": 195,
+   "label": "B250",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B247": {
+   "id": "B247",
+   "floor": 2,
+   "x": -313,
+   "y": 429,
+   "label": "B247",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B265": {
+   "id": "B265",
+   "floor": 2,
+   "x": -348,
+   "y": -171,
+   "label": "B265",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B266": {
+   "id": "B266",
+   "floor": 2,
+   "x": -373,
+   "y": -216,
+   "label": "B266",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B277": {
+   "id": "B277",
+   "floor": 2,
+   "x": -373,
+   "y": -299,
+   "label": "B277",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B278": {
+   "id": "B278",
+   "floor": 2,
+   "x": -342,
+   "y": -252,
+   "label": "B278",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B279": {
+   "id": "B279",
+   "floor": 2,
+   "x": -306,
+   "y": -188,
+   "label": "B279",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "Transfer": {
+   "id": "Transfer",
+   "floor": 2,
+   "x": 0,
+   "y": -17,
+   "label": "中转通道",
+   "kind": "transfer",
+   "zone": "arrivals",
+   "priority": 3
+  },
+  "ArrivalI": {
+   "id": "ArrivalI",
+   "floor": 2,
+   "x": 268,
+   "y": -17,
+   "label": "国际到达通道",
+   "kind": "arrival",
+   "zone": "arrivals",
+   "priority": 3
+  },
+  "ArrivalD": {
+   "id": "ArrivalD",
+   "floor": 2,
+   "x": -270,
+   "y": -17,
+   "label": "国内到达通道",
+   "kind": "arrival",
+   "zone": "arrivals",
+   "priority": 2
+  },
+  "BagD2": {
+   "id": "BagD2",
+   "floor": 2,
+   "x": -35,
+   "y": 68,
+   "label": "行李提取换层 D",
+   "kind": "lift",
+   "zone": "arrivals",
+   "priority": 1
+  },
+  "BagI2": {
+   "id": "BagI2",
+   "floor": 2,
+   "x": 35,
+   "y": 68,
+   "label": "行李提取换层 I",
+   "kind": "lift",
+   "zone": "arrivals",
+   "priority": 1
+  },
+  "BagD1": {
+   "id": "BagD1",
+   "floor": 1,
+   "x": -35,
+   "y": 68,
+   "label": "行李提取换层 D",
+   "kind": "lift",
+   "zone": "arrivals",
+   "priority": 2
+  },
+  "claimD": {
+   "id": "claimD",
+   "floor": 1,
+   "x": -115,
+   "y": 68,
+   "label": "国内 31–41",
+   "kind": "claim",
+   "zone": "arrivals",
+   "priority": 3
+  },
+  "exitD": {
+   "id": "exitD",
+   "floor": 1,
+   "x": -115,
+   "y": 111,
+   "label": "国内到达出口",
+   "kind": "exit",
+   "zone": "public",
+   "priority": 3
+  },
+  "P49": {
+   "id": "P49",
+   "floor": 1,
+   "x": -200,
+   "y": 151,
+   "label": "49 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "P50": {
+   "id": "P50",
+   "floor": 1,
+   "x": -123,
+   "y": 151,
+   "label": "50 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "P51": {
+   "id": "P51",
+   "floor": 1,
+   "x": -57,
+   "y": 151,
+   "label": "51 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "BagI1": {
+   "id": "BagI1",
+   "floor": 1,
+   "x": 35,
+   "y": 68,
+   "label": "行李提取换层 I",
+   "kind": "lift",
+   "zone": "arrivals",
+   "priority": 2
+  },
+  "claimI": {
+   "id": "claimI",
+   "floor": 1,
+   "x": 115,
+   "y": 68,
+   "label": "国际 42–51",
+   "kind": "claim",
+   "zone": "arrivals",
+   "priority": 3
+  },
+  "exitI": {
+   "id": "exitI",
+   "floor": 1,
+   "x": 115,
+   "y": 111,
+   "label": "国际到达出口",
+   "kind": "exit",
+   "zone": "public",
+   "priority": 3
+  },
+  "P52": {
+   "id": "P52",
+   "floor": 1,
+   "x": 57,
+   "y": 151,
+   "label": "52 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "P53": {
+   "id": "P53",
+   "floor": 1,
+   "x": 123,
+   "y": 151,
+   "label": "53 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "P54": {
+   "id": "P54",
+   "floor": 1,
+   "x": 200,
+   "y": 151,
+   "label": "54 号门",
+   "kind": "entry",
+   "zone": "public",
+   "priority": 1
+  },
+  "GTC": {
+   "id": "GTC",
+   "floor": 1,
+   "x": 0,
+   "y": 170,
+   "label": "往交通中心",
+   "kind": "exit",
+   "zone": "public",
+   "priority": 3
+  },
+  "C31": {
+   "id": "C31",
+   "floor": 1,
+   "x": -205,
+   "y": 54,
+   "label": "31 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C32": {
+   "id": "C32",
+   "floor": 1,
+   "x": -185,
+   "y": 54,
+   "label": "32 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C33": {
+   "id": "C33",
+   "floor": 1,
+   "x": -165,
+   "y": 54,
+   "label": "33 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C34": {
+   "id": "C34",
+   "floor": 1,
+   "x": -145,
+   "y": 54,
+   "label": "34 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C35": {
+   "id": "C35",
+   "floor": 1,
+   "x": -125,
+   "y": 54,
+   "label": "35 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C36": {
+   "id": "C36",
+   "floor": 1,
+   "x": -105,
+   "y": 54,
+   "label": "36 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C37": {
+   "id": "C37",
+   "floor": 1,
+   "x": -85,
+   "y": 54,
+   "label": "37 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C38": {
+   "id": "C38",
+   "floor": 1,
+   "x": -65,
+   "y": 54,
+   "label": "38 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C39": {
+   "id": "C39",
+   "floor": 1,
+   "x": -45,
+   "y": 54,
+   "label": "39 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C40": {
+   "id": "C40",
+   "floor": 1,
+   "x": -25,
+   "y": 54,
+   "label": "40 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C41": {
+   "id": "C41",
+   "floor": 1,
+   "x": -5,
+   "y": 54,
+   "label": "41 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C42": {
+   "id": "C42",
+   "floor": 1,
+   "x": 25,
+   "y": 54,
+   "label": "42 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C43": {
+   "id": "C43",
+   "floor": 1,
+   "x": 45,
+   "y": 54,
+   "label": "43 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C44": {
+   "id": "C44",
+   "floor": 1,
+   "x": 65,
+   "y": 54,
+   "label": "44 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C45": {
+   "id": "C45",
+   "floor": 1,
+   "x": 85,
+   "y": 54,
+   "label": "45 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C46": {
+   "id": "C46",
+   "floor": 1,
+   "x": 105,
+   "y": 54,
+   "label": "46 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C47": {
+   "id": "C47",
+   "floor": 1,
+   "x": 125,
+   "y": 54,
+   "label": "47 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C48": {
+   "id": "C48",
+   "floor": 1,
+   "x": 145,
+   "y": 54,
+   "label": "48 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C49": {
+   "id": "C49",
+   "floor": 1,
+   "x": 165,
+   "y": 54,
+   "label": "49 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C50": {
+   "id": "C50",
+   "floor": 1,
+   "x": 185,
+   "y": 54,
+   "label": "50 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "C51": {
+   "id": "C51",
+   "floor": 1,
+   "x": 205,
+   "y": 54,
+   "label": "51 号转盘",
+   "kind": "belt",
+   "zone": "arrivals",
+   "priority": 0
+  },
+  "LiftFood4": {
+   "id": "LiftFood4",
+   "floor": 4,
+   "x": 0,
+   "y": 5,
+   "label": "餐饮层电梯",
+   "kind": "lift",
+   "zone": "public",
+   "priority": 2
+  },
+  "Food-1": {
+   "id": "Food-1",
+   "floor": 4,
+   "x": -155,
+   "y": -6,
+   "label": "餐饮平台 · 西",
+   "kind": "food",
+   "zone": "public",
+   "priority": 3
+  },
+  "Food1": {
+   "id": "Food1",
+   "floor": 4,
+   "x": 155,
+   "y": -6,
+   "label": "餐饮平台 · 东",
+   "kind": "food",
+   "zone": "public",
+   "priority": 3
+  },
+  "LiftI4": {
+   "id": "LiftI4",
+   "floor": 4,
+   "x": 267,
+   "y": -102,
+   "label": "北指廊换层",
+   "kind": "lift",
+   "zone": "international",
+   "priority": 3
+  },
+  "N4": {
+   "id": "N4",
+   "floor": 4,
+   "x": 267,
+   "y": -140,
+   "label": "国际候机",
+   "kind": "pier",
+   "zone": "international",
+   "priority": 2
+  },
+  "A168": {
+   "id": "A168",
+   "floor": 4,
+   "x": 202,
+   "y": -151,
+   "label": "A168",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A169": {
+   "id": "A169",
+   "floor": 4,
+   "x": 124,
+   "y": -151,
+   "label": "A169",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A170": {
+   "id": "A170",
+   "floor": 4,
+   "x": 61,
+   "y": -151,
+   "label": "A170",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A171": {
+   "id": "A171",
+   "floor": 4,
+   "x": -61,
+   "y": -151,
+   "label": "A171",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A172": {
+   "id": "A172",
+   "floor": 4,
+   "x": -124,
+   "y": -151,
+   "label": "A172",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A173": {
+   "id": "A173",
+   "floor": 4,
+   "x": -202,
+   "y": -151,
+   "label": "A173",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "LiftE4": {
+   "id": "LiftE4",
+   "floor": 4,
+   "x": 328,
+   "y": -185,
+   "label": "东六换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "B155": {
+   "id": "B155",
+   "floor": 4,
+   "x": 321,
+   "y": -158,
+   "label": "B155",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B167": {
+   "id": "B167",
+   "floor": 4,
+   "x": 335,
+   "y": -204,
+   "label": "B167",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "W5Up": {
+   "id": "W5Up",
+   "floor": 2,
+   "x": -422,
+   "y": 159,
+   "label": "B50–52 换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "W5Lo": {
+   "id": "W5Lo",
+   "floor": 1,
+   "x": -422,
+   "y": 159,
+   "label": "B50–52 换层",
+   "kind": "lift",
+   "zone": "domestic",
+   "priority": 1
+  },
+  "B50": {
+   "id": "B50",
+   "floor": 1,
+   "x": -436,
+   "y": 149,
+   "label": "B50",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "B51": {
+   "id": "B51",
+   "floor": 1,
+   "x": -472,
+   "y": 149,
+   "label": "B51",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "B52": {
+   "id": "B52",
+   "floor": 1,
+   "x": -508,
+   "y": 149,
+   "label": "B52",
+   "kind": "gate",
+   "zone": "domestic",
+   "priority": 2
+  },
+  "E5Up": {
+   "id": "E5Up",
+   "floor": 3,
+   "x": 422,
+   "y": 159,
+   "label": "A50–51 换层",
+   "kind": "lift",
+   "zone": "international",
+   "priority": 1
+  },
+  "E5Lo": {
+   "id": "E5Lo",
+   "floor": 1,
+   "x": 422,
+   "y": 159,
+   "label": "A50–51 换层",
+   "kind": "lift",
+   "zone": "international",
+   "priority": 1
+  },
+  "A50": {
+   "id": "A50",
+   "floor": 1,
+   "x": 436,
+   "y": 149,
+   "label": "A50",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  },
+  "A51": {
+   "id": "A51",
+   "floor": 1,
+   "x": 472,
+   "y": 149,
+   "label": "A51",
+   "kind": "gate",
+   "zone": "international",
+   "priority": 2
+  }
+ },
+ "edges": [
+  {
+   "start": "D41",
+   "end": "D42",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 71.0
+  },
+  {
+   "start": "D42",
+   "end": "D43",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "D43",
+   "end": "D44",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 69.0
+  },
+  {
+   "start": "D44",
+   "end": "D45",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "D45",
+   "end": "D46",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 72.0
+  },
+  {
+   "start": "D46",
+   "end": "D47",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "D47",
+   "end": "D48",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 105.0
+  },
+  {
+   "start": "D41",
+   "end": "CI-C",
+   "via": [
+    [
+     -197,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "CI-C",
+   "end": "aisleC",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D42",
+   "end": "CI-D",
+   "via": [
+    [
+     -162,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 46.0
+  },
+  {
+   "start": "CI-D",
+   "end": "aisleD",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D43",
+   "end": "CI-E",
+   "via": [
+    [
+     -127,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 46.0
+  },
+  {
+   "start": "CI-E",
+   "end": "aisleE",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D43",
+   "end": "CI-F",
+   "via": [
+    [
+     -92,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 63.0
+  },
+  {
+   "start": "CI-F",
+   "end": "aisleF",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D44",
+   "end": "CI-G",
+   "via": [
+    [
+     -57,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 45.0
+  },
+  {
+   "start": "CI-G",
+   "end": "aisleG",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D45",
+   "end": "CI-H",
+   "via": [
+    [
+     -22,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 45.0
+  },
+  {
+   "start": "CI-H",
+   "end": "aisleH",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D45",
+   "end": "CI-J",
+   "via": [
+    [
+     13,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "CI-J",
+   "end": "aisleJ",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D45",
+   "end": "CI-K",
+   "via": [
+    [
+     22,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 73.0
+  },
+  {
+   "start": "CI-K",
+   "end": "aisleK",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D46",
+   "end": "CI-L",
+   "via": [
+    [
+     57,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 38.0
+  },
+  {
+   "start": "CI-L",
+   "end": "aisleL",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D47",
+   "end": "CI-M",
+   "via": [
+    [
+     92,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 38.0
+  },
+  {
+   "start": "CI-M",
+   "end": "aisleM",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D47",
+   "end": "CI-N",
+   "via": [
+    [
+     127,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 71.0
+  },
+  {
+   "start": "CI-N",
+   "end": "aisleN",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D48",
+   "end": "CI-P",
+   "via": [
+    [
+     162,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 73.0
+  },
+  {
+   "start": "CI-P",
+   "end": "aisleP",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "D48",
+   "end": "CI-Q",
+   "via": [
+    [
+     197,
+     152
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 38.0
+  },
+  {
+   "start": "CI-Q",
+   "end": "aisleQ",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 83.0
+  },
+  {
+   "start": "aisleC",
+   "end": "aisleD",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleD",
+   "end": "aisleE",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleE",
+   "end": "aisleF",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleF",
+   "end": "aisleG",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleG",
+   "end": "aisleH",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleH",
+   "end": "aisleJ",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleJ",
+   "end": "aisleK",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 9.0
+  },
+  {
+   "start": "aisleK",
+   "end": "aisleL",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleL",
+   "end": "aisleM",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleM",
+   "end": "aisleN",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleN",
+   "end": "aisleP",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleP",
+   "end": "aisleQ",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 35.0
+  },
+  {
+   "start": "aisleJ",
+   "end": "LiftFood3",
+   "via": [
+    [
+     0,
+     32
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 40.0
+  },
+  {
+   "start": "aisleF",
+   "end": "SEC-D",
+   "via": [
+    [
+     -111,
+     32
+    ]
+   ],
+   "twoWay": false,
+   "kind": "screen",
+   "cost": 95.0
+  },
+  {
+   "start": "aisleN",
+   "end": "SEC-I",
+   "via": [
+    [
+     139,
+     32
+    ]
+   ],
+   "twoWay": false,
+   "kind": "screen",
+   "cost": 88.0
+  },
+  {
+   "start": "SEC-D",
+   "end": "LiftD3",
+   "via": [
+    [
+     -111,
+     -89
+    ],
+    [
+     -270,
+     -89
+    ]
+   ],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 217.0
+  },
+  {
+   "start": "SEC-I",
+   "end": "LiftI3",
+   "via": [
+    [
+     139,
+     -89
+    ],
+    [
+     267,
+     -89
+    ]
+   ],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 186.0
+  },
+  {
+   "start": "LiftI3",
+   "end": "AE5",
+   "via": [
+    [
+     267,
+     -82
+    ],
+    [
+     310,
+     -82
+    ],
+    [
+     310,
+     85
+    ],
+    [
+     300,
+     85
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 314.0
+  },
+  {
+   "start": "AE5",
+   "end": "AE4",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 346.0
+  },
+  {
+   "start": "AE5",
+   "end": "A145",
+   "via": [
+    [
+     391,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 112.0
+  },
+  {
+   "start": "AE5",
+   "end": "A146",
+   "via": [
+    [
+     449,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 170.0
+  },
+  {
+   "start": "AE5",
+   "end": "A147",
+   "via": [
+    [
+     503,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 224.0
+  },
+  {
+   "start": "AE5",
+   "end": "A148",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 226.0
+  },
+  {
+   "start": "AE5",
+   "end": "A149",
+   "via": [
+    [
+     503,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 224.0
+  },
+  {
+   "start": "AE5",
+   "end": "A150",
+   "via": [
+    [
+     449,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 170.0
+  },
+  {
+   "start": "AE5",
+   "end": "A151",
+   "via": [
+    [
+     391,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 112.0
+  },
+  {
+   "start": "AE4",
+   "end": "A135",
+   "via": [
+    [
+     384,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 105.0
+  },
+  {
+   "start": "AE4",
+   "end": "A136",
+   "via": [
+    [
+     426,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 147.0
+  },
+  {
+   "start": "AE4",
+   "end": "A137",
+   "via": [
+    [
+     466,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 187.0
+  },
+  {
+   "start": "AE4",
+   "end": "A138",
+   "via": [
+    [
+     503,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 224.0
+  },
+  {
+   "start": "AE4",
+   "end": "A139",
+   "via": [
+    [
+     526,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 233.0
+  },
+  {
+   "start": "AE4",
+   "end": "A140",
+   "via": [
+    [
+     526,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 233.0
+  },
+  {
+   "start": "AE4",
+   "end": "A141",
+   "via": [
+    [
+     503,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 224.0
+  },
+  {
+   "start": "AE4",
+   "end": "A142",
+   "via": [
+    [
+     452,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 173.0
+  },
+  {
+   "start": "AE4",
+   "end": "A143",
+   "via": [
+    [
+     389,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 110.0
+  },
+  {
+   "start": "LiftI3",
+   "end": "A152",
+   "via": [
+    [
+     267,
+     -82
+    ],
+    [
+     310,
+     -82
+    ],
+    [
+     310,
+     18
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 164.0
+  },
+  {
+   "start": "LiftI3",
+   "end": "A153",
+   "via": [
+    [
+     267,
+     -82
+    ],
+    [
+     310,
+     -82
+    ],
+    [
+     310,
+     -17
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 129.0
+  },
+  {
+   "start": "LiftI3",
+   "end": "A154",
+   "via": [
+    [
+     267,
+     -82
+    ],
+    [
+     310,
+     -82
+    ],
+    [
+     310,
+     -56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 90.0
+  },
+  {
+   "start": "BE6",
+   "end": "B156",
+   "via": [
+    [
+     422,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 46.0
+  },
+  {
+   "start": "BE6",
+   "end": "B157",
+   "via": [
+    [
+     467,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 91.0
+  },
+  {
+   "start": "BE6",
+   "end": "B158",
+   "via": [
+    [
+     524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 140.0
+  },
+  {
+   "start": "BE6",
+   "end": "B159",
+   "via": [
+    [
+     524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 128.0
+  },
+  {
+   "start": "BE6",
+   "end": "B160",
+   "via": [
+    [
+     524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 139.0
+  },
+  {
+   "start": "BE6",
+   "end": "B161",
+   "via": [
+    [
+     511,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 134.0
+  },
+  {
+   "start": "BE6",
+   "end": "B162",
+   "via": [
+    [
+     489,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 114.0
+  },
+  {
+   "start": "BE6",
+   "end": "B163",
+   "via": [
+    [
+     467,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 92.0
+  },
+  {
+   "start": "BE6",
+   "end": "B164",
+   "via": [
+    [
+     429,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 54.0
+  },
+  {
+   "start": "BE6",
+   "end": "B165",
+   "via": [
+    [
+     400,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 25.0
+  },
+  {
+   "start": "BE6",
+   "end": "B166",
+   "via": [
+    [
+     380,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 28.0
+  },
+  {
+   "start": "LiftE3",
+   "end": "BE6",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 136.69
+  },
+  {
+   "start": "LiftD3",
+   "end": "LiftD2",
+   "via": [],
+   "twoWay": false,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "LiftD2",
+   "end": "NW",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 38.0
+  },
+  {
+   "start": "LiftD2",
+   "end": "BW5",
+   "via": [
+    [
+     -270,
+     61
+    ],
+    [
+     -300,
+     61
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 291.0
+  },
+  {
+   "start": "BW5",
+   "end": "BW4",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 346.0
+  },
+  {
+   "start": "BW5",
+   "end": "B251",
+   "via": [
+    [
+     -414,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 135.0
+  },
+  {
+   "start": "BW5",
+   "end": "B252",
+   "via": [
+    [
+     -461,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 182.0
+  },
+  {
+   "start": "BW5",
+   "end": "B253",
+   "via": [
+    [
+     -511,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 232.0
+  },
+  {
+   "start": "BW5",
+   "end": "B254",
+   "via": [
+    [
+     -528,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 237.0
+  },
+  {
+   "start": "BW5",
+   "end": "B255",
+   "via": [
+    [
+     -528,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 235.0
+  },
+  {
+   "start": "BW5",
+   "end": "B256",
+   "via": [
+    [
+     -528,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 245.0
+  },
+  {
+   "start": "BW5",
+   "end": "B257",
+   "via": [
+    [
+     -509,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 230.0
+  },
+  {
+   "start": "BW5",
+   "end": "B258",
+   "via": [
+    [
+     -459,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 180.0
+  },
+  {
+   "start": "BW5",
+   "end": "B259",
+   "via": [
+    [
+     -412,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 133.0
+  },
+  {
+   "start": "BW5",
+   "end": "B260",
+   "via": [
+    [
+     -373,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 94.0
+  },
+  {
+   "start": "BW4",
+   "end": "B238",
+   "via": [
+    [
+     -421,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 142.0
+  },
+  {
+   "start": "BW4",
+   "end": "B239",
+   "via": [
+    [
+     -457,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 178.0
+  },
+  {
+   "start": "BW4",
+   "end": "B240",
+   "via": [
+    [
+     -507,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 228.0
+  },
+  {
+   "start": "BW4",
+   "end": "B241",
+   "via": [
+    [
+     -526,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 232.0
+  },
+  {
+   "start": "BW4",
+   "end": "B242",
+   "via": [
+    [
+     -526,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 234.0
+  },
+  {
+   "start": "BW4",
+   "end": "B243",
+   "via": [
+    [
+     -509,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 230.0
+  },
+  {
+   "start": "BW4",
+   "end": "B244",
+   "via": [
+    [
+     -464,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 185.0
+  },
+  {
+   "start": "BW4",
+   "end": "B245",
+   "via": [
+    [
+     -425,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 146.0
+  },
+  {
+   "start": "BW4",
+   "end": "B246",
+   "via": [
+    [
+     -370,
+     505
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 91.0
+  },
+  {
+   "start": "NW",
+   "end": "B173",
+   "via": [
+    [
+     -202,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 79.0
+  },
+  {
+   "start": "NW",
+   "end": "B172",
+   "via": [
+    [
+     -124,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 157.0
+  },
+  {
+   "start": "NW",
+   "end": "B171",
+   "via": [
+    [
+     -61,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 220.0
+  },
+  {
+   "start": "NW",
+   "end": "B170",
+   "via": [
+    [
+     61,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 342.0
+  },
+  {
+   "start": "NW",
+   "end": "B169",
+   "via": [
+    [
+     124,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 405.0
+  },
+  {
+   "start": "NW",
+   "end": "B168",
+   "via": [
+    [
+     202,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 483.0
+  },
+  {
+   "start": "LiftD2",
+   "end": "B261",
+   "via": [
+    [
+     -270,
+     -90
+    ],
+    [
+     -300,
+     -90
+    ],
+    [
+     -300,
+     48
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 189.0
+  },
+  {
+   "start": "LiftD2",
+   "end": "B262",
+   "via": [
+    [
+     -270,
+     -90
+    ],
+    [
+     -300,
+     -90
+    ],
+    [
+     -300,
+     9
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 150.0
+  },
+  {
+   "start": "LiftD2",
+   "end": "B263",
+   "via": [
+    [
+     -270,
+     -90
+    ],
+    [
+     -300,
+     -90
+    ],
+    [
+     -300,
+     -31
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 110.0
+  },
+  {
+   "start": "LiftD2",
+   "end": "B264",
+   "via": [
+    [
+     -270,
+     -90
+    ],
+    [
+     -300,
+     -90
+    ],
+    [
+     -300,
+     -73
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 68.0
+  },
+  {
+   "start": "NW",
+   "end": "BW6",
+   "via": [
+    [
+     -294,
+     -127
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 231.22
+  },
+  {
+   "start": "BW6",
+   "end": "B267",
+   "via": [
+    [
+     -448,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 72.0
+  },
+  {
+   "start": "BW6",
+   "end": "B268",
+   "via": [
+    [
+     -501,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 125.0
+  },
+  {
+   "start": "BW6",
+   "end": "B269",
+   "via": [
+    [
+     -524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 142.0
+  },
+  {
+   "start": "BW6",
+   "end": "B270",
+   "via": [
+    [
+     -524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 132.0
+  },
+  {
+   "start": "BW6",
+   "end": "B271",
+   "via": [
+    [
+     -524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 133.0
+  },
+  {
+   "start": "BW6",
+   "end": "B272",
+   "via": [
+    [
+     -524,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 144.0
+  },
+  {
+   "start": "BW6",
+   "end": "B273",
+   "via": [
+    [
+     -509,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 134.0
+  },
+  {
+   "start": "BW6",
+   "end": "B274",
+   "via": [
+    [
+     -464,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 89.0
+  },
+  {
+   "start": "BW6",
+   "end": "B275",
+   "via": [
+    [
+     -420,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 45.0
+  },
+  {
+   "start": "BW6",
+   "end": "B276",
+   "via": [
+    [
+     -398,
+     -303
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 23.0
+  },
+  {
+   "start": "BW5",
+   "end": "B250",
+   "via": [
+    [
+     -299,
+     195
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 48.01
+  },
+  {
+   "start": "BW4",
+   "end": "B247",
+   "via": [
+    [
+     -299,
+     429
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 90.01
+  },
+  {
+   "start": "NW",
+   "end": "B265",
+   "via": [
+    [
+     -294,
+     -127
+    ],
+    [
+     -319.75,
+     -171
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 106.53
+  },
+  {
+   "start": "NW",
+   "end": "B266",
+   "via": [
+    [
+     -294,
+     -127
+    ],
+    [
+     -346.08522727272725,
+     -216
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 157.33
+  },
+  {
+   "start": "NW",
+   "end": "B277",
+   "via": [
+    [
+     -294,
+     -127
+    ],
+    [
+     -394.6590909090909,
+     -299
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 248.24
+  },
+  {
+   "start": "NW",
+   "end": "B278",
+   "via": [
+    [
+     -294,
+     -127
+    ],
+    [
+     -367.1534090909091,
+     -252
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 197.28
+  },
+  {
+   "start": "NW",
+   "end": "B279",
+   "via": [
+    [
+     -294,
+     -127
+    ],
+    [
+     -329.6988636363636,
+     -188
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 121.67
+  },
+  {
+   "start": "ArrivalD",
+   "end": "Transfer",
+   "via": [],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 270.0
+  },
+  {
+   "start": "Transfer",
+   "end": "BagD2",
+   "via": [
+    [
+     0,
+     58
+    ],
+    [
+     -35,
+     58
+    ]
+   ],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 120.0,
+   "flow": "D"
+  },
+  {
+   "start": "ArrivalI",
+   "end": "Transfer",
+   "via": [],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 268.0
+  },
+  {
+   "start": "Transfer",
+   "end": "BagI2",
+   "via": [
+    [
+     0,
+     58
+    ],
+    [
+     35,
+     58
+    ]
+   ],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 120.0,
+   "flow": "I"
+  },
+  {
+   "start": "BagD2",
+   "end": "BagD1",
+   "via": [],
+   "twoWay": false,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "BagD1",
+   "end": "claimD",
+   "via": [
+    [
+     -35,
+     79
+    ],
+    [
+     -115,
+     79
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 102.0
+  },
+  {
+   "start": "claimD",
+   "end": "exitD",
+   "via": [],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 43.0
+  },
+  {
+   "start": "exitD",
+   "end": "P49",
+   "via": [
+    [
+     -115,
+     144
+    ],
+    [
+     -200,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 125.0
+  },
+  {
+   "start": "exitD",
+   "end": "P50",
+   "via": [
+    [
+     -115,
+     144
+    ],
+    [
+     -123,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 48.0
+  },
+  {
+   "start": "exitD",
+   "end": "P51",
+   "via": [
+    [
+     -115,
+     144
+    ],
+    [
+     -57,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 98.0
+  },
+  {
+   "start": "BagI2",
+   "end": "BagI1",
+   "via": [],
+   "twoWay": false,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "BagI1",
+   "end": "claimI",
+   "via": [
+    [
+     35,
+     79
+    ],
+    [
+     115,
+     79
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 102.0
+  },
+  {
+   "start": "claimI",
+   "end": "exitI",
+   "via": [],
+   "twoWay": false,
+   "kind": "walk",
+   "cost": 43.0
+  },
+  {
+   "start": "exitI",
+   "end": "P52",
+   "via": [
+    [
+     115,
+     144
+    ],
+    [
+     57,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 98.0
+  },
+  {
+   "start": "exitI",
+   "end": "P53",
+   "via": [
+    [
+     115,
+     144
+    ],
+    [
+     123,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 48.0
+  },
+  {
+   "start": "exitI",
+   "end": "P54",
+   "via": [
+    [
+     115,
+     144
+    ],
+    [
+     200,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 125.0
+  },
+  {
+   "start": "exitD",
+   "end": "GTC",
+   "via": [
+    [
+     -115,
+     144
+    ],
+    [
+     0,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 174.0
+  },
+  {
+   "start": "exitI",
+   "end": "GTC",
+   "via": [
+    [
+     115,
+     144
+    ],
+    [
+     0,
+     144
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 174.0
+  },
+  {
+   "start": "claimD",
+   "end": "C31",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -205,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 104.0
+  },
+  {
+   "start": "claimD",
+   "end": "C32",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -185,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 84.0
+  },
+  {
+   "start": "claimD",
+   "end": "C33",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -165,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "claimD",
+   "end": "C34",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -145,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 44.0
+  },
+  {
+   "start": "claimD",
+   "end": "C35",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -125,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "claimD",
+   "end": "C36",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -105,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "claimD",
+   "end": "C37",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -85,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 44.0
+  },
+  {
+   "start": "claimD",
+   "end": "C38",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -65,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "claimD",
+   "end": "C39",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -45,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 84.0
+  },
+  {
+   "start": "claimD",
+   "end": "C40",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -25,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 104.0
+  },
+  {
+   "start": "claimD",
+   "end": "C41",
+   "via": [
+    [
+     -115,
+     56
+    ],
+    [
+     -5,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 124.0
+  },
+  {
+   "start": "claimI",
+   "end": "C42",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     25,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 104.0
+  },
+  {
+   "start": "claimI",
+   "end": "C43",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     45,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 84.0
+  },
+  {
+   "start": "claimI",
+   "end": "C44",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     65,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "claimI",
+   "end": "C45",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     85,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 44.0
+  },
+  {
+   "start": "claimI",
+   "end": "C46",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     105,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "claimI",
+   "end": "C47",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     125,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "claimI",
+   "end": "C48",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     145,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 44.0
+  },
+  {
+   "start": "claimI",
+   "end": "C49",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     165,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 64.0
+  },
+  {
+   "start": "claimI",
+   "end": "C50",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     185,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 84.0
+  },
+  {
+   "start": "claimI",
+   "end": "C51",
+   "via": [
+    [
+     115,
+     56
+    ],
+    [
+     205,
+     56
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 104.0
+  },
+  {
+   "start": "LiftFood3",
+   "end": "LiftFood4",
+   "via": [],
+   "twoWay": true,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "LiftFood4",
+   "end": "Food-1",
+   "via": [
+    [
+     0,
+     -6
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 166.0
+  },
+  {
+   "start": "LiftFood4",
+   "end": "Food1",
+   "via": [
+    [
+     0,
+     -6
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 166.0
+  },
+  {
+   "start": "LiftI3",
+   "end": "LiftI4",
+   "via": [],
+   "twoWay": true,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "LiftI4",
+   "end": "N4",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 38.0
+  },
+  {
+   "start": "N4",
+   "end": "A168",
+   "via": [
+    [
+     202,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 76.0
+  },
+  {
+   "start": "N4",
+   "end": "A169",
+   "via": [
+    [
+     124,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 154.0
+  },
+  {
+   "start": "N4",
+   "end": "A170",
+   "via": [
+    [
+     61,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 217.0
+  },
+  {
+   "start": "N4",
+   "end": "A171",
+   "via": [
+    [
+     -61,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 339.0
+  },
+  {
+   "start": "N4",
+   "end": "A172",
+   "via": [
+    [
+     -124,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 402.0
+  },
+  {
+   "start": "N4",
+   "end": "A173",
+   "via": [
+    [
+     -202,
+     -140
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 480.0
+  },
+  {
+   "start": "LiftE4",
+   "end": "LiftE3",
+   "via": [],
+   "twoWay": true,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "LiftE4",
+   "end": "B155",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 27.89
+  },
+  {
+   "start": "LiftE4",
+   "end": "B167",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 20.25
+  },
+  {
+   "start": "BW5",
+   "end": "W5Up",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 122.0
+  },
+  {
+   "start": "W5Up",
+   "end": "W5Lo",
+   "via": [],
+   "twoWay": true,
+   "kind": "lift",
+   "cost": 10
+  },
+  {
+   "start": "W5Lo",
+   "end": "B50",
+   "via": [
+    [
+     -436,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "W5Lo",
+   "end": "B51",
+   "via": [
+    [
+     -472,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 60.0
+  },
+  {
+   "start": "W5Lo",
+   "end": "B52",
+   "via": [
+    [
+     -508,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 96.0
+  },
+  {
+   "start": "AE5",
+   "end": "E5Up",
+   "via": [],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 122.0
+  },
+  {
+   "start": "E5Up",
+   "end": "E5Lo",
+   "via": [],
+   "twoWay": true,
+   "kind": "lift",
+   "cost": 20
+  },
+  {
+   "start": "E5Lo",
+   "end": "A50",
+   "via": [
+    [
+     436,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 24.0
+  },
+  {
+   "start": "E5Lo",
+   "end": "A51",
+   "via": [
+    [
+     472,
+     159
+    ]
+   ],
+   "twoWay": true,
+   "kind": "walk",
+   "cost": 60.0
+  }
+ ]
+}
